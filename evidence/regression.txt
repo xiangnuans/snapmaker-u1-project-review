@@ -1,0 +1,14 @@
+PASS four-toolhead nozzle change and exit 1
+PASS preview-only changes do not fail a comparison
+PASS model-entry changes are returned separately
+PASS missing setting is distinct from a value
+PASS missing Orca metadata returns exit 2 with guidance
+PASS HTML escapes settings and cannot overwrite input
+PASS exact planned change with decimal normalization
+PASS no-op fails an expected edit
+PASS reversed inputs fail an expected edit
+PASS profile slot 3 delta is isolated
+PASS extra build changes are flagged
+PASS invalid or identical expected dimensions are rejected
+PASS alternate path to original input is protected
+PASS duplicate settings cannot hide ambiguity

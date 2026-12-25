@@ -1,0 +1,26 @@
+{
+  "nozzle_profile_deltas": [],
+  "before": "no-sparse-layers-project.3mf",
+  "after": "no-sparse-layers-layer-height-024.3mf",
+  "settings_changed": [
+    {
+      "setting": "layer_height",
+      "area": "Process",
+      "before": {
+        "present": true,
+        "value": "0.2"
+      },
+      "after": {
+        "present": true,
+        "value": "0.24"
+      }
+    }
+  ],
+  "build_entries_changed": [],
+  "review": {
+    "from_mm": "0.20",
+    "to_mm": "0.24",
+    "matches": true,
+    "unexpected": []
+  }
+}

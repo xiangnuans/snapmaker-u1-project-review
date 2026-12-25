@@ -1,0 +1,214 @@
+{
+  "nozzle_profile_deltas": [],
+  "before": "no-sparse-layers-project.3mf",
+  "after": "tower-right-edge-orca-2.4.1.3mf",
+  "settings_changed": [
+    {
+      "setting": "filament_colour_mode",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "0",
+          "0"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "0"
+        ]
+      }
+    },
+    {
+      "setting": "filament_flow_step_size",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "1",
+          "1"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "1"
+        ]
+      }
+    },
+    {
+      "setting": "filament_multi_colors",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "",
+          ""
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          ""
+        ]
+      }
+    },
+    {
+      "setting": "filament_tower_interface_pre_extrusion_dist",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "10",
+          "10"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "10"
+        ]
+      }
+    },
+    {
+      "setting": "filament_tower_interface_pre_extrusion_length",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "0",
+          "0"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "0"
+        ]
+      }
+    },
+    {
+      "setting": "filament_tower_interface_print_temp",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "-1",
+          "-1"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "-1"
+        ]
+      }
+    },
+    {
+      "setting": "filament_volume_type",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "standard",
+          "standard"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "standard"
+        ]
+      }
+    },
+    {
+      "setting": "wipe_tower_no_sparse_layers",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": "1"
+      },
+      "after": {
+        "present": true,
+        "value": "0"
+      }
+    },
+    {
+      "setting": "wipe_tower_x",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "15"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "236.5"
+        ]
+      }
+    },
+    {
+      "setting": "wipe_tower_y",
+      "area": "Other settings",
+      "before": {
+        "present": true,
+        "value": [
+          "220"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "100"
+        ]
+      }
+    }
+  ],
+  "build_entries_changed": [
+    {
+      "path": "3D/3dmodel.model",
+      "change": "modified",
+      "before_sha256": "00ec18d7b796e8797a63662ea4adb3d96f2af764860ce69808cb7d4fe5f66d6f",
+      "after_sha256": "f89a219447f29ad8f32716a940a4b3981e7fe14182d3df17ed59e2c8049db69d"
+    },
+    {
+      "path": "3D/Objects/body.stl_1.model",
+      "change": "removed",
+      "before_sha256": "3206ae39c063c56ce502ef6b36bfb0a5c74da4c3904642fdb4cfb3e60333d6ac",
+      "after_sha256": null
+    },
+    {
+      "path": "3D/Objects/inlay.stl_2.model",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "2ab3a6defe7c82ae77173c32f3ef2d92f2917d0e1ce472e5454559138756cc07"
+    },
+    {
+      "path": "3D/Objects/ring.stl_1.model",
+      "change": "added",
+      "before_sha256": null,
+      "after_sha256": "dc2749d8307738ac01e85eeef29302fb80ab644ff36f7b90f469dc3a73549e97"
+    },
+    {
+      "path": "3D/_rels/3dmodel.model.rels",
+      "change": "modified",
+      "before_sha256": "f8ac944583c16f2ed4bf796098e6969c502123e755a2e732c4cc7dfdb6dcdda9",
+      "after_sha256": "3affe2ffc68db8cb77dbfb9950ea33c074ffc4e3d7373fc1e59fd93c2da1fe0d"
+    },
+    {
+      "path": "Metadata/custom_gcode_per_layer.xml",
+      "change": "removed",
+      "before_sha256": "eee5b0f88b797419589359c590e08b0fc6cf175ce1aad9119d9ebd630fae7c40",
+      "after_sha256": null
+    },
+    {
+      "path": "Metadata/model_settings.config",
+      "change": "modified",
+      "before_sha256": "cb943e93e673c5965f3847eeb11fa7f9a36447e9d0f4c110e08dd040a75cf2b7",
+      "after_sha256": "783a7537f829c3e322b6f48fcca5ae6482aaa3857da1f5e54cb23bc0e8b64c25"
+    }
+  ]
+}

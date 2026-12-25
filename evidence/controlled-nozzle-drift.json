@@ -1,0 +1,56 @@
+{
+  "nozzle_profile_deltas": [
+    {
+      "slot": 3,
+      "before": "0.4",
+      "after": "0.6"
+    }
+  ],
+  "before": "no-sparse-layers-project.3mf",
+  "after": "controlled-nozzle-drift.3mf",
+  "settings_changed": [
+    {
+      "setting": "nozzle_diameter",
+      "area": "Machine",
+      "before": {
+        "present": true,
+        "value": [
+          "0.4",
+          "0.4",
+          "0.4",
+          "0.4"
+        ]
+      },
+      "after": {
+        "present": true,
+        "value": [
+          "0.4",
+          "0.4",
+          "0.6",
+          "0.4"
+        ]
+      }
+    },
+    {
+      "setting": "layer_height",
+      "area": "Process",
+      "before": {
+        "present": true,
+        "value": "0.2"
+      },
+      "after": {
+        "present": true,
+        "value": "0.24"
+      }
+    }
+  ],
+  "build_entries_changed": [],
+  "review": {
+    "from_mm": "0.20",
+    "to_mm": "0.24",
+    "matches": false,
+    "unexpected": [
+      "nozzle_diameter"
+    ]
+  }
+}
